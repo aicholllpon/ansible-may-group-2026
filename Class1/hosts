@@ -1,0 +1,7 @@
+[aws]
+
+ec2-instance-1 ansible_host=3.131.82.82 ansible_user=ubuntu ansible_ssh_private_key_file=/Users/aicholpon/Downloads/my-laptop-keys.pem ansible_ssh_common_args="-o IdentitiesOnly=yes"
+
+ec2-instance-2 ansible_host=3.143.250.195 ansible_user=ubuntu ansible_ssh_private_key_file=/Users/aicholpon/Downloads/my-laptop-keys.pem ansible_ssh_common_args="-o IdentitiesOnly=yes"
+
+ec2-instance-3 ansible_host=77.113.229.125 ansible_user=ubuntu ansible_ssh_private_key_file=/Users/aicholpon/Downloads/my-laptop-keys.pem ansible_ssh_common_args="-o IdentitiesOnly=yes"
